@@ -1,0 +1,59 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #4e342e, #6d4c41, #fbc02d);
+    color: white;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background: linear-gradient(rgba(78,52,46,0.85), rgba(251,192,45,0.6));
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 40px;
+}
+
+button {
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: none;
+    background: #fbc02d;
+    color: #4e342e;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* CONTAINER */
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* CARD */
+.card {
+    background: rgba(255,255,255,0.1);
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+/* PREVIEW */
+#preview {
+    display: none;
+    margin-top: 10px;
+    max-width: 100%;
+}
+
+/* CANVAS */
+canvas {
+    background: white;
+    border-radius: 10px;
+}
